@@ -1,0 +1,606 @@
+<!DOCTYPE html>
+<html lang="en" class="scroll-smooth">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>A. Thariq Ahamed | Digital Marketing & SEO Executive</title>
+    <link rel="icon"type="image/x-icon"href="img\icons\title round.png">
+    <meta name="description"
+        content="Portfolio of Thariq Ahamed, a Digital Marketing & SEO Executive from Namakkal, India. Expert in SEO, Local SEO, and Growth Strategies.">
+
+    <!-- Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link
+        href="https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;600;800&family=Orbitron:wght@400;700;900&display=swap"
+        rel="stylesheet">
+
+    <!-- Icons -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+
+    <!-- Tailwind CSS -->
+    <script src="https://cdn.tailwindcss.com"></script>
+    <script src="js/config.js"></script>
+    <!-- Favicon -->
+    <link rel="icon" type="image/png" sizes="48x48" href="images/title_img.png">
+
+    <!-- Custom CSS -->
+    <link rel="stylesheet" href="css/style.css">
+</head>
+
+<body class="antialiased selection:bg-neonPurple selection:text-white">
+
+    <!-- Custom Cursor -->
+    <div id="cursor-dot"></div>
+    <div id="cursor-outline"></div>
+
+    <!-- 3D Background -->
+    <canvas id="bg-canvas"></canvas>
+
+    <!-- Navigation -->
+    <nav class="fixed w-full z-50 transition-all duration-300 py-4" id="navbar">
+        <div class="container mx-auto px-6">
+            <div class="glass-panel rounded-full px-6 py-3 flex justify-between items-center max-w-4xl mx-auto">
+                <a href="#"
+                    class="font-orbitron font-bold text-xl tracking-wider text-white hover:text-neonBlue transition-colors">
+                    TA<span class="text-neonPurple">.</span>
+                </a>
+                <ul class="hidden md:flex space-x-8 text-sm font-semibold tracking-wide">
+                    <li><a href="#about" class="nav-link hover:text-neonBlue transition-colors relative group">
+                            About
+                            <span
+                                class="absolute -bottom-1 left-0 w-0 h-0.5 bg-neonBlue transition-all group-hover:w-full"></span>
+                        </a></li>
+                    <li><a href="#experience" class="nav-link hover:text-neonPurple transition-colors relative group">
+                            Experience
+                            <span
+                                class="absolute -bottom-1 left-0 w-0 h-0.5 bg-neonPurple transition-all group-hover:w-full"></span>
+                        </a></li>
+                    <li><a href="#skills" class="nav-link hover:text-neonGold transition-colors relative group">
+                            Skills
+                            <span
+                                class="absolute -bottom-1 left-0 w-0 h-0.5 bg-neonGold transition-all group-hover:w-full"></span>
+                        </a></li>
+                    <li><a href="#contact" class="nav-link hover:text-white transition-colors relative group">
+                            Contact
+                            <span
+                                class="absolute -bottom-1 left-0 w-0 h-0.5 bg-white transition-all group-hover:w-full"></span>
+                        </a></li>
+                </ul>
+                <a href="#contact"
+                    class="hidden md:inline-block px-5 py-2 rounded-full border border-neonBlue text-neonBlue hover:bg-neonBlue hover:text-black transition-all duration-300 font-bold text-xs uppercase tracking-widest">
+                    Hire Me
+                </a>
+                <!-- Mobile Menu Button -->
+                <button class="md:hidden text-white focus:outline-none"
+                    onclick="document.getElementById('mobile-menu').classList.toggle('hidden')">
+                    <i class="fas fa-bars text-xl"></i>
+                </button>
+            </div>
+        </div>
+        <!-- Mobile Menu -->
+        <div id="mobile-menu"
+            class="hidden absolute top-20 left-0 w-full glass-panel border-t border-gray-800 md:hidden">
+            <ul class="flex flex-col p-6 space-y-4 text-center">
+                <li><a href="#about" class="block hover:text-neonBlue">About</a></li>
+                <li><a href="#experience" class="block hover:text-neonPurple">Experience</a></li>
+                <li><a href="#skills" class="block hover:text-neonGold">Skills</a></li>
+                <li><a href="#contact" class="block hover:text-white">Contact</a></li>
+            </ul>
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <header class="relative min-h-screen flex items-center overflow-hidden pt-20 md:pt-0">
+        <div class="container mx-auto px-6 relative z-10">
+            <div class="flex flex-col lg:flex-row items-center justify-between gap-12">
+                <!-- Left Content -->
+                <div class="lg:w-3/5 text-center lg:text-left">
+                    <p class="text-neonBlue tracking-[0.5em] mb-4 text-sm font-bold animate-gsap-hero-1 opacity-0">
+                        GROW-RANK-CONVERT</p>
+
+                    <h1
+                        class="font-orbitron text-5xl md:text-7xl lg:text-8xl font-black mb-6 text-white leading-tight animate-gsap-hero-2 opacity-0 perspective-1000">
+                        <span
+                            class="block transform-gpu transition-transform duration-500 hover:scale-105 cursor-default">Thariq</span>
+                        <span
+                            class="text-gradient block transform-gpu transition-transform duration-500 hover:scale-105 cursor-default">Ahamed</span>
+                    </h1>
+
+                    <div class="h-12 md:h-16 mb-8 overflow-hidden relative">
+                        <div id="morphing-title"
+                            class="font-sans text-2xl md:text-4xl font-light text-gray-300 animate-gsap-hero-3 opacity-0">
+                            <!-- JS will inject content here -->
+                        </div>
+                    </div>
+
+                    <p
+                        class="text-gray-400 max-w-2xl mx-auto lg:mx-0 mb-10 text-lg leading-relaxed animate-gsap-hero-4 opacity-0">
+                        Driving organic growth through SEO, Local SEO & Digital Marketing.
+                        Crafting digital experiences that convert and strategies that scale.
+                    </p>
+
+                    <div
+                        class="flex flex-col md:flex-row gap-6 justify-center lg:justify-start items-center animate-gsap-hero-5 opacity-0">
+                        <a href="#experience"
+                            class="group relative px-8 py-4 bg-transparent overflow-hidden rounded-none border border-neonBlue text-white font-bold transition-all hover:shadow-[0_0_20px_rgba(0,243,255,0.4)]">
+                            <span
+                                class="absolute w-0 h-0 transition-all duration-500 ease-out bg-neonBlue rounded-full group-hover:w-80 group-hover:h-80 -top-10 -left-10 opacity-10"></span>
+                            <span class="relative flex items-center gap-2">
+                                View My Work <i
+                                    class="fas fa-arrow-right transform group-hover:translate-x-1 transition-transform"></i>
+                            </span>
+                        </a>
+                        <a href="#contact"
+                            class="group px-8 py-4 bg-white/5 border border-white/10 hover:bg-white/10 text-white font-bold transition-all backdrop-blur-sm">
+                            Contact Me
+                        </a>
+                    </div>
+                </div>
+
+                <!-- Right Content (Final professional Blended Portrait) -->
+                <div
+                    class="w-full lg:w-1/2 relative lg:absolute lg:right-12 lg:bottom-0 h-[500px] md:h-[600px] lg:h-full flex items-end justify-center animate-gsap-hero-img opacity-0 pointer-events-none lg:pointer-events-auto mt-12 lg:mt-0">
+                    <div class="relative h-full w-full flex items-end justify-center hero-img-tilt lg:pt-16">
+                        <!-- Digital Marketing Icons Background -->
+                        <div class="absolute inset-0 z-0 pointer-events-none opacity-40">
+                            <i
+                                class="fas fa-search text-neonBlue text-2xl lg:text-4xl absolute top-1/4 left-1/4 animate-float-slow"></i>
+                            <i
+                                class="fas fa-chart-pie text-neonPurple text-4xl lg:text-6xl absolute top-1/3 right-1/4 animate-float-delayed"></i>
+                            <i
+                                class="fas fa-bullhorn text-neonGold text-2xl lg:text-4xl absolute bottom-1/4 left-1/3 animate-float"></i>
+                            <i
+                                class="fab fa-google text-neonBlue text-3xl lg:text-5xl absolute bottom-1/3 right-1/3 animate-float-delayed"></i>
+                        </div>
+
+                        <!-- Main Portrait -->
+                        <img src="images/hero_img.jpeg" alt="Thariq Ahamed"
+                            class="h-full lg:h-[115%] w-auto max-w-none object-contain hero-portrait-large transform translate-x-0 lg:translate-y-6"
+                            onerror="this.src='https://images.unsplash.com/photo-1507003211169-0a1dd7228f2d?q=80&w=1974&auto=format&fit=crop'">
+
+                        <!-- Atmospheric Lighting -->
+                        <div
+                            class="absolute top-1/4 right-0 left-0 mx-auto w-64 h-64 lg:w-96 lg:h-96 bg-neonBlue/10 rounded-full blur-[80px] lg:blur-[120px] z-[-1]">
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <!-- Scroll Indicator -->
+        <div
+            class="absolute bottom-10 left-1/2 transform -translate-x-1/2 flex flex-col items-center animate-bounce opacity-70">
+            <span class="text-xs tracking-widest mb-2 text-neonPurple">SCROLL</span>
+            <div class="w-[1px] h-16 bg-gradient-to-b from-neonPurple to-transparent"></div>
+        </div>
+    </header>
+
+    <!-- About Section -->
+    <section id="about" class="py-20 relative">
+        <div class="container mx-auto px-6">
+            <div class="grid grid-cols-1 lg:grid-cols-2 gap-16 items-center">
+                <!-- Visual Element -->
+                <div class="relative perspective-1000 group about-img-tilt">
+                    <div
+                        class="absolute inset-0 bg-gradient-to-r from-neonBlue to-neonPurple rounded-2xl blur-2xl opacity-20 group-hover:opacity-40 transition-opacity duration-500">
+                    </div>
+                    <div
+                        class="glass-card rounded-2xl p-8 relative z-10 transform transition-transform duration-100 hover:rotate-y-6 hover:rotate-x-6">
+                        <!-- Abstract 3D representation of profile/brand -->
+                        <div class="h-64 flex items-center justify-center relative overflow-hidden">
+                            <div
+                                class="absolute inset-0 bg-[url('https://www.transparenttextures.com/patterns/cubes.png')] opacity-10">
+                            </div>
+                            <i
+                                class="fas fa-chart-line text-8xl text-transparent bg-clip-text bg-gradient-to-r from-neonBlue to-neonPurple"></i>
+                            <div class="absolute top-4 right-4 p-3 glass-panel rounded-full animate-pulse">
+                                <i class="fas fa-rocket text-neonGold"></i>
+                            </div>
+                            <div class="absolute bottom-4 left-4 p-3 glass-panel rounded-full animate-bounce delay-700">
+                                <i class="fas fa-search-dollar text-neonBlue"></i>
+                            </div>
+                        </div>
+                        <div class="mt-6 space-y-4">
+                            <div class="flex items-center gap-4">
+                                <div
+                                    class="w-12 h-12 rounded-full bg-neonBlue/20 flex items-center justify-center text-neonBlue">
+                                    <i class="fas fa-bullseye"></i>
+                                </div>
+                                <div>
+                                    <h4 class="font-bold text-white">Result Oriented</h4>
+                                    <p class="text-xs text-gray-400">Data-driven strategies for ROI</p>
+                                </div>
+                            </div>
+                            <div class="flex items-center gap-4">
+                                <div
+                                    class="w-12 h-12 rounded-full bg-neonPurple/20 flex items-center justify-center text-neonPurple">
+                                    <i class="fas fa-globe"></i>
+                                </div>
+                                <div>
+                                    <h4 class="font-bold text-white">Global & Local</h4>
+                                    <p class="text-xs text-gray-400">Expertise in GMB & International SEO</p>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Content -->
+                <div class="space-y-8">
+                    <h2 class="text-4xl md:text-5xl font-orbitron font-bold gs-reveal-title">
+                        About <span class="text-neonBlue">Me</span>
+                    </h2>
+                    <div class="space-y-6 text-gray-300 leading-relaxed text-lg">
+                        <p class="gs-reveal-text">
+                            I am a passionate <strong class="text-white">Digital Marketing Executive</strong> with
+                            hands-on freelance experience specializing in SEO, Local SEO, Social Media Marketing, and
+                            Paid Advertising.
+                        </p>
+                        <p class="gs-reveal-text">
+                            My proven ability lies in improving organic visibility, boosting local rankings, enhancing
+                            website performance, and generating high-quality leads. I bridge the gap between creative
+                            content and technical algorithms.
+                        </p>
+                        <p class="gs-reveal-text">
+                            With a strong technical background in <strong class="text-neonPurple">WordPress, HTML, and
+                                CSS</strong>, coupled with analytical skills in Google Analytics and Search Console, I
+                            ensure your digital foundation is solid and scalable.
+                        </p>
+                    </div>
+
+                    <div class="flex flex-wrap gap-3 gs-reveal-btns">
+                        <span
+                            class="px-4 py-1 rounded-full border border-gray-700 text-sm text-gray-300 bg-black/50 hover:border-neonBlue transition-colors">Google
+                            Analytics</span>
+                        <span
+                            class="px-4 py-1 rounded-full border border-gray-700 text-sm text-gray-300 bg-black/50 hover:border-neonPurple transition-colors">GSC</span>
+                        <span
+                            class="px-4 py-1 rounded-full border border-gray-700 text-sm text-gray-300 bg-black/50 hover:border-neonGold transition-colors">Meta
+                            Ads</span>
+                        <span
+                            class="px-4 py-1 rounded-full border border-gray-700 text-sm text-gray-300 bg-black/50 hover:border-neonBlue transition-colors">SEO
+                            Strategy</span>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Experience Section -->
+    <section id="experience" class="py-24 relative overflow-hidden">
+        <div class="absolute top-0 right-0 w-96 h-96 bg-neonPurple/10 rounded-full blur-[100px] pointer-events-none">
+        </div>
+        <div class="container mx-auto px-6 relative z-10">
+            <h2 class="text-4xl md:text-5xl font-orbitron font-bold text-center mb-20 section-title opacity-0">
+                Explore My <span class="text-neonPurple">Work</span>
+            </h2>
+
+            <div class="relative max-w-4xl mx-auto">
+                <!-- Timeline Line -->
+                <div class="timeline-line"></div>
+
+                <!-- Experience Item 1 -->
+                <div class="experience-item mb-16 relative grid grid-cols-1 md:grid-cols-2 gap-8 items-center">
+                    <div
+                        class="md:text-right order-2 md:order-1 md:pr-12 glass-card p-6 rounded-xl experience-card transform translate-y-10 opacity-0">
+                        <span
+                            class="text-neonBlue font-bold text-sm tracking-widest uppercase mb-2 block">Freelance</span>
+                        <h3 class="text-2xl font-bold text-white mb-1">Digital Marketing Executive</h3>
+                        <h4 class="text-lg text-gray-400 mb-4">KSR Realty – Chennai</h4>
+                        <ul class="text-sm text-gray-300 space-y-2 list-none">
+                            <li><i class="fas fa-check text-neonBlue mr-2"></i>Planned and executed social media
+                                marketing</li>
+                            <li><i class="fas fa-check text-neonBlue mr-2"></i>Designed creatives and ran Meta Ads
+                                campaigns</li>
+                            <li><i class="fas fa-check text-neonBlue mr-2"></i>Optimized Google Business Profile</li>
+                        </ul>
+                    </div>
+                    <!-- Center Dot -->
+                    <div
+                        class="absolute left-1/2 top-1/2 transform -translate-x-1/2 -translate-y-1/2 w-4 h-4 bg-neonBlue rounded-full shadow-[0_0_15px_#00f3ff] z-10 hidden md:block">
+                    </div>
+                    <div class="order-1 md:order-2 md:pl-12"></div> <!-- Spacer -->
+                </div>
+
+                <!-- Experience Item 2 -->
+                <div class="experience-item mb-16 relative grid grid-cols-1 md:grid-cols-2 gap-8 items-center">
+                    <div class="order-1 md:order-1 md:pr-12"></div> <!-- Spacer -->
+                    <!-- Center Dot -->
+                    <div
+                        class="absolute left-1/2 top-1/2 transform -translate-x-1/2 -translate-y-1/2 w-4 h-4 bg-neonPurple rounded-full shadow-[0_0_15px_#bc13fe] z-10 hidden md:block">
+                    </div>
+                    <div
+                        class="order-2 md:order-2 md:pl-12 glass-card p-6 rounded-xl experience-card transform translate-y-10 opacity-0">
+                        <span
+                            class="text-neonPurple font-bold text-sm tracking-widest uppercase mb-2 block">Freelance</span>
+                        <h3 class="text-2xl font-bold text-white mb-1">SEO Executive</h3>
+                        <h4 class="text-lg text-gray-400 mb-4">Curtain Park – Coimbatore</h4>
+                        <ul class="text-sm text-gray-300 space-y-2 list-none">
+                            <li><i class="fas fa-check text-neonPurple mr-2"></i>Implemented comprehensive SEO strategy
+                            </li>
+                            <li><i class="fas fa-check text-neonPurple mr-2"></i>Improved SERP rankings significantly
+                            </li>
+                            <li><i class="fas fa-check text-neonPurple mr-2"></i>Enhanced Google Business Profile
+                                visibility</li>
+                        </ul>
+                    </div>
+                </div>
+
+                <!-- Experience Item 3 -->
+                <div class="experience-item relative grid grid-cols-1 md:grid-cols-2 gap-8 items-center">
+                    <div
+                        class="md:text-right order-2 md:order-1 md:pr-12 glass-card p-6 rounded-xl experience-card transform translate-y-10 opacity-0">
+                        <span
+                            class="text-neonGold font-bold text-sm tracking-widest uppercase mb-2 block">Freelance</span>
+                        <h3 class="text-2xl font-bold text-white mb-1">SEO Executive</h3>
+                        <h4 class="text-lg text-gray-400 mb-4">Creative Designs – Namakkal</h4>
+                        <ul class="text-sm text-gray-300 space-y-2 list-none">
+                            <li><i class="fas fa-check text-neonGold mr-2"></i>Complete SEO strategy & Keyword Research
+                            </li>
+                            <li><i class="fas fa-check text-neonGold mr-2"></i>On-page & Technical SEO optimization</li>
+                            <li><i class="fas fa-check text-neonGold mr-2"></i>Monitored performance via GA & GSC</li>
+                        </ul>
+                    </div>
+                    <!-- Center Dot -->
+                    <div
+                        class="absolute left-1/2 top-1/2 transform -translate-x-1/2 -translate-y-1/2 w-4 h-4 bg-neonGold rounded-full shadow-[0_0_15px_#ffd700] z-10 hidden md:block">
+                    </div>
+                    <div class="order-1 md:order-2 md:pl-12"></div> <!-- Spacer -->
+                </div>
+
+            </div>
+        </div>
+    </section>
+
+    <!-- Skills Section -->
+    <section id="skills" class="py-24 relative">
+        <div class="container mx-auto px-6 text-center">
+            <h2 class="text-4xl md:text-5xl font-orbitron font-bold mb-16 section-title opacity-0">
+                My <span class="text-neonGold">Skills</span>
+            </h2>
+
+            <!-- 3D Floating Icons Grid -->
+            <div class="grid grid-cols-2 md:grid-cols-4 lg:grid-cols-6 gap-8 md:gap-12 max-w-6xl mx-auto"
+                id="skills-grid">
+                <!-- Icons generated by JS or hardcoded here -->
+                <!-- Skill 1 -->
+                <div class="skill-icon-container group relative flex flex-col items-center justify-center p-6">
+                    <div
+                        class="text-5xl md:text-6xl mb-2 text-gray-500 group-hover:text-neonBlue transition-colors duration-300 skill-icon floating-icon">
+                        <i class="fas fa-search"></i>
+                    </div>
+                    <span class="skill-tooltip">SEO</span>
+                </div>
+                <!-- Skill 2 -->
+                <div class="skill-icon-container group relative flex flex-col items-center justify-center p-6">
+                    <div
+                        class="text-5xl md:text-6xl mb-2 text-gray-500 group-hover:text-neonBlue transition-colors duration-300 skill-icon floating-icon">
+                        <i class="fas fa-map-marked-alt"></i>
+                    </div>
+                    <span class="skill-tooltip">Local SEO</span>
+                </div>
+                <!-- Skill 3 -->
+                <div class="skill-icon-container group relative flex flex-col items-center justify-center p-6">
+                    <div
+                        class="text-5xl md:text-6xl mb-2 text-gray-500 group-hover:text-neonPurple transition-colors duration-300 skill-icon floating-icon">
+                        <i class="fas fa-chart-line"></i>
+                    </div>
+                    <span class="skill-tooltip">Google Analytics</span>
+                </div>
+                <!-- Skill 4 -->
+                <div class="skill-icon-container group relative flex flex-col items-center justify-center p-6">
+                    <div
+                        class="text-5xl md:text-6xl mb-2 text-gray-500 group-hover:text-neonPurple transition-colors duration-300 skill-icon floating-icon">
+                        <i class="fas fa-terminal"></i>
+                    </div>
+                    <span class="skill-tooltip">GSC</span>
+                </div>
+                <!-- Skill 5 -->
+                <div class="skill-icon-container group relative flex flex-col items-center justify-center p-6">
+                    <div
+                        class="text-5xl md:text-6xl mb-2 text-gray-500 group-hover:text-blue-500 transition-colors duration-300 skill-icon floating-icon">
+                        <i class="fab fa-facebook-square"></i>
+                    </div>
+                    <span class="skill-tooltip">Meta Ads</span>
+                </div>
+                <!-- Skill 6 -->
+                <div class="skill-icon-container group relative flex flex-col items-center justify-center p-6">
+                    <div
+                        class="text-5xl md:text-6xl mb-2 text-gray-500 group-hover:text-red-500 transition-colors duration-300 skill-icon floating-icon">
+                        <i class="fab fa-google-plus-g"></i>
+                    </div>
+                    <span class="skill-tooltip">Google Ads</span>
+                </div>
+                <!-- Skill 7 -->
+                <div class="skill-icon-container group relative flex flex-col items-center justify-center p-6">
+                    <div
+                        class="text-5xl md:text-6xl mb-2 text-gray-500 group-hover:text-green-400 transition-colors duration-300 skill-icon floating-icon">
+                        <i class="fas fa-key"></i>
+                    </div>
+                    <span class="skill-tooltip">Keyword Research</span>
+                </div>
+                <!-- Skill 8 -->
+                <div class="skill-icon-container group relative flex flex-col items-center justify-center p-6">
+                    <div
+                        class="text-5xl md:text-6xl mb-2 text-gray-500 group-hover:text-yellow-400 transition-colors duration-300 skill-icon floating-icon">
+                        <i class="fas fa-pen-alt"></i>
+                    </div>
+                    <span class="skill-tooltip">Content Opt.</span>
+                </div>
+                <!-- Skill 9 -->
+                <div class="skill-icon-container group relative flex flex-col items-center justify-center p-6">
+                    <div
+                        class="text-5xl md:text-6xl mb-2 text-gray-500 group-hover:text-pink-500 transition-colors duration-300 skill-icon floating-icon">
+                        <i class="fas fa-share-alt"></i>
+                    </div>
+                    <span class="skill-tooltip">SMM</span>
+                </div>
+                <!-- Skill 10 -->
+                <div class="skill-icon-container group relative flex flex-col items-center justify-center p-6">
+                    <div
+                        class="text-5xl md:text-6xl mb-2 text-gray-500 group-hover:text-cyan-400 transition-colors duration-300 skill-icon floating-icon">
+                        <i class="fab fa-wordpress"></i>
+                    </div>
+                    <span class="skill-tooltip">WordPress</span>
+                </div>
+                <!-- Skill 11 -->
+                <div class="skill-icon-container group relative flex flex-col items-center justify-center p-6">
+                    <div
+                        class="text-5xl md:text-6xl mb-2 text-gray-500 group-hover:text-orange-500 transition-colors duration-300 skill-icon floating-icon">
+                        <i class="fab fa-html5"></i>
+                    </div>
+                    <span class="skill-tooltip">HTML</span>
+                </div>
+                <!-- Skill 12 -->
+                <div class="skill-icon-container group relative flex flex-col items-center justify-center p-6">
+                    <div
+                        class="text-5xl md:text-6xl mb-2 text-gray-500 group-hover:text-blue-400 transition-colors duration-300 skill-icon floating-icon">
+                        <i class="fab fa-css3-alt"></i>
+                    </div>
+                    <span class="skill-tooltip">CSS</span>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Certificates -->
+    <section class="py-20 bg-gradient-to-b from-transparent to-black/50">
+        <div class="container mx-auto px-6">
+            <div class="max-w-2xl mx-auto">
+                <!-- Certificates -->
+                <div
+                    class="glass-card p-8 rounded-2xl border-l-4 border-neonBlue transform hover:scale-105 transition-transform flex flex-col md:flex-row items-center gap-6">
+                    <div class="flex items-center justify-center w-16 h-16 rounded-full bg-neonBlue/10 flex-shrink-0">
+                        <i class="fas fa-medal text-3xl text-neonBlue"></i>
+                    </div>
+                    <div class="text-center md:text-left">
+                        <h3 class="text-2xl font-bold font-orbitron mb-2">Certification</h3>
+                        <div class="text-lg text-gray-300">
+                            <span class="block font-bold text-white">Full Stack Digital Marketing Course</span>
+                            <span class="text-sm text-gray-500">Simplified E-Learning</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Contact Section -->
+    <section id="contact" class="py-24 relative min-h-screen flex items-center">
+        <div class="container mx-auto px-6">
+            <div class="max-w-4xl mx-auto glass-card p-8 md:p-12 rounded-3xl relative overflow-hidden contact-float">
+                <!-- Decorative bg elements inside card -->
+                <div
+                    class="absolute top-0 right-0 w-64 h-64 bg-neonBlue/10 rounded-full blur-3xl -translate-y-1/2 translate-x-1/2">
+                </div>
+
+                <div class="relative z-10 grid grid-cols-1 md:grid-cols-2 gap-12">
+                    <!-- Contact Info -->
+                    <div class="space-y-8">
+                        <h2 class="text-4xl font-orbitron font-bold">Let's <span class="text-gradient">Connect</span>
+                        </h2>
+                        <p class="text-gray-400">Ready to scale your business? Let's discuss how we can achieve your
+                            growth goals together.</p>
+
+                        <div class="space-y-6">
+                            <div class="flex items-center gap-4 group cursor-pointer">
+                                <div
+                                    class="w-12 h-12 rounded-full glass-panel flex items-center justify-center text-neonBlue group-hover:bg-neonBlue group-hover:text-black transition-all">
+                                    <i class="fas fa-phone-alt"></i>
+                                </div>
+                                <div>
+                                    <p class="text-sm text-gray-500">Phone</p>
+                                    <a href="tel:+919659018868"
+                                        class="text-lg font-semibold hover:text-neonBlue transition-colors">+91
+                                        96590 18868</a>
+                                </div>
+                            </div>
+
+                            <div class="flex items-center gap-4 group cursor-pointer">
+                                <div
+                                    class="w-12 h-12 rounded-full glass-panel flex items-center justify-center text-neonPurple group-hover:bg-neonPurple group-hover:text-black transition-all">
+                                    <i class="fas fa-envelope"></i>
+                                </div>
+                                <div>
+                                    <p class="text-sm text-gray-500">Email</p>
+                                    <a href="mailto:thariqthajmil@gmail.com"
+                                        class="text-lg font-semibold hover:text-neonPurple transition-colors">thariqthajmil@gmail.com</a>
+                                </div>
+                            </div>
+
+                            <div class="flex items-center gap-4 group cursor-pointer">
+                                <div
+                                    class="w-12 h-12 rounded-full glass-panel flex items-center justify-center text-neonGold group-hover:bg-neonGold group-hover:text-black transition-all">
+                                    <i class="fas fa-map-marker-alt"></i>
+                                </div>
+                                <div>
+                                    <p class="text-sm text-gray-500">Location</p>
+                                    <p class="text-lg font-semibold">Namakkal, Tamil Nadu, India</p>
+                                </div>
+                            </div>
+                        </div>
+
+                        <div class="flex gap-4 pt-4">
+                            <a href="https://linkedin.com/in/thariq-ahamed" target="_blank"
+                                class="w-10 h-10 rounded-full bg-white/10 flex items-center justify-center hover:bg-[#0077b5] hover:scale-110 transition-all">
+                                <i class="fab fa-linkedin-in"></i>
+                            </a>
+                            <a href="https://www.facebook.com/thariq.thajmil"
+                                class="w-10 h-10 rounded-full bg-white/10 flex items-center justify-center hover:bg-[#1877F2] hover:scale-110 transition-all">
+                                <i class="fab fa-facebook-f"></i>
+                            </a>
+                            <a href="https://www.reddit.com/u/riqz_digitalmarket/s/ICPMqdvuod"
+                                class="w-10 h-10 rounded-full bg-white/10 flex items-center justify-center hover:bg-[#FF4500] hover:scale-110 transition-all">
+                                <i class="fab fa-reddit-alien"></i>
+                            </a>
+                            <a href="https://www.instagram.com/thariq.thajmil"
+                                class="w-10 h-10 rounded-full bg-white/10 flex items-center justify-center hover:bg-pink-600 hover:scale-110 transition-all">
+                                <i class="fab fa-instagram"></i>
+                            </a>
+                        </div>
+                    </div>
+
+                    <!-- Form -->
+                    <form class="space-y-4" onsubmit="event.preventDefault(); alert('Message sent! (Demo)');">
+                        <div class="group relative">
+                            <input type="text" placeholder="Name"
+                                class="w-full bg-black/30 border border-gray-700 rounded-lg px-4 py-3 text-white focus:outline-none focus:border-neonBlue transition-colors peer"
+                                required>
+                        </div>
+                        <div class="group relative">
+                            <input type="email" placeholder="Email"
+                                class="w-full bg-black/30 border border-gray-700 rounded-lg px-4 py-3 text-white focus:outline-none focus:border-neonBlue transition-colors peer"
+                                required>
+                        </div>
+                        <div class="group relative">
+                            <textarea rows="4" placeholder="Message"
+                                class="w-full bg-black/30 border border-gray-700 rounded-lg px-4 py-3 text-white focus:outline-none focus:border-neonBlue transition-colors peer"
+                                required></textarea>
+                        </div>
+                        <button type="submit"
+                            class="w-full bg-gradient-to-r from-neonBlue to-neonPurple text-black font-bold py-3 rounded-lg hover:shadow-[0_0_20px_rgba(188,19,254,0.4)] transition-all transform hover:-translate-y-1">
+                            Send Message
+                        </button>
+                    </form>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="py-8 text-center text-gray-600 text-sm border-t border-white/5 relative z-10 bg-black">
+        <p>&copy;2026 Thariq Ahamed. All Rights Reserved.</p>
+        
+    </footer>
+
+    <!-- Scripts -->
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.2/gsap.min.js"></script>
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.2/ScrollTrigger.min.js"></script>
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/three.js/r128/three.min.js"></script>
+
+    <script src="js/script.js"></script>
+</body>
+
+</html>
